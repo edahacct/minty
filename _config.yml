@@ -1,0 +1,8 @@
+title: minty
+description: Notes, etc
+theme: minima
+
+url: "https://edahacct.github.io"
+baseurl: ""
+
+permalink: /:title/
