@@ -1,0 +1,13 @@
+# Obsidian settings
+.obsidian/
+
+# macOS files
+.DS_Store
+
+# Jekyll-generated files
+_site/
+.jekyll-cache/
+.sass-cache/
+
+# Local development
+.bundle/
